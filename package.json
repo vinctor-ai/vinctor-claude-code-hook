@@ -1,0 +1,25 @@
+{
+  "name": "vinctor-claude-code-hook",
+  "version": "0.3.0-preview.3",
+  "description": "Claude Code PreToolUse hook routing tool calls through Vinctor runtime authorization.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "bin": { "vinctor-claude-hook": "./dist/src/cli.js" },
+  "files": ["dist/src", "README.md", "LICENSE"],
+  "scripts": {
+    "clean": "rm -rf dist",
+    "build": "tsc -p tsconfig.json && chmod +x dist/src/cli.js",
+    "test": "npm run build && node --test dist/test/*.test.js dist/test/commands/*.test.js dist/test/defaults/*.test.js dist/test/classifiers/*.test.js dist/test/classifiers/mcp/*.test.js",
+    "test:integration": "npm run build && node --test dist/test-integration/*.test.js"
+  },
+  "dependencies": {
+    "micromatch": "^4.0.5"
+  },
+  "devDependencies": {
+    "@types/micromatch": "^4.0.6",
+    "@types/node": "^20.19.41",
+    "typescript": "^5.4.0"
+  }
+}
