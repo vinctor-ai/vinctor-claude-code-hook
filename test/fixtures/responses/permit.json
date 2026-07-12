@@ -1,0 +1,1 @@
+{ "decision": "permit", "grant_id": "grnt_test", "agent_id": "agent:test", "scope_matched": "deploy:npm/package", "audit_event_id": "evt_x" }
