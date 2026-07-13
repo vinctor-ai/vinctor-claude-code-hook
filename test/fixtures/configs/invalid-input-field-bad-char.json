@@ -1,0 +1,1 @@
+{ "version": 1, "rules": [ { "tool": "mcp__x__y", "matchType": "exact", "pattern": "x", "inputField": "bad field", "action": "read", "resource": "x" } ] }
