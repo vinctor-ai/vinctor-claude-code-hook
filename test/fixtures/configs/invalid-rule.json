@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "rules": [
+    { "tool": "Bash", "matchType": "exact", "pattern": "x", "action": "yell", "resource": "x" }
+  ]
+}

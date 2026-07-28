@@ -1,0 +1,18 @@
+{
+  "_comment": [
+    "Provenance for the VENDORED copy of the canonical host-classification",
+    "fixture. test/host-classification.test.ts recomputes the sha256 of the",
+    "vendored file and fails if it differs, so the fixture cannot be edited in",
+    "this repo without re-vendoring from the source below \u2014 a one-sided change",
+    "cannot pass CI silently (PKA-114).",
+    "To change the contract: change it in vinctor-conformance, then re-vendor",
+    "here AND in the sibling hook, updating source + sha256 in both.",
+    "",
+    "`source` MUST name a commit reachable from vinctor-conformance main. A pin",
+    "to a PR branch dies when that branch is deleted on merge, and then nobody",
+    "can re-derive what the vendored bytes were supposed to be. Check with",
+    "`git merge-base --is-ancestor <sha> origin/main` before recording it."
+  ],
+  "source": "github.com/pkachuc/vinctor-conformance@47a2f46 fixtures/host-classification.json",
+  "sha256": "5167af12bf25bb8b3bf2db372faffcfd1e69dca9c9378bacfb7853f8a69ad31c"
+}
