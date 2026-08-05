@@ -1,0 +1,8 @@
+{
+  "hook_event_name": "PreToolUse",
+  "session_id": "session_test",
+  "cwd": "/repo",
+  "tool_name": "mcp__github__create_issue",
+  "tool_input": { "owner": "pkachuc", "repo": "vinctor-claude-code-hook", "title": "x", "body": "y" },
+  "tool_use_id": "toolu_test"
+}

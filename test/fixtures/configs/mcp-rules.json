@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "tool": "mcp__filesystem__read_file",
+      "matchType": "glob",
+      "pattern": "**/etc/**",
+      "inputField": "path",
+      "action": "read",
+      "resource": "secret/etc"
+    },
+    {
+      "tool": "mcp__github__create_issue",
+      "matchType": "exact",
+      "pattern": "vinctor-claude-code-hook",
+      "inputField": "repo",
+      "action": "write",
+      "resource": "github/issue/vinctor"
+    }
+  ]
+}

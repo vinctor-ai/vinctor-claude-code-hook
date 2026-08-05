@@ -1,0 +1,21 @@
+{
+  "_comment": [
+    "Provenance for the VENDORED copy of the canonical multi-effect",
+    "requirement vectors (PKA-145). test/multi-effect-vectors.test.ts",
+    "recomputes the sha256 of the vendored file and fails if it differs, so",
+    "the fixture cannot be edited in this repo without re-vendoring from the",
+    "source below - a one-sided change cannot pass CI silently.",
+    "To change the contract: change it in vinctor-conformance, then re-vendor",
+    "here AND in the sibling hook, updating source + sha256 in both.",
+    "",
+    "`source` MUST name a commit reachable from vinctor-conformance `main`.",
+    "Verify it BEFORE writing it down:",
+    "  git -C ../vinctor-conformance fetch --prune",
+    "  git -C ../vinctor-conformance merge-base --is-ancestor <sha> origin/main",
+    "A pin to a PR branch dies when that branch is deleted on merge, and then",
+    "nobody can re-derive what the vendored bytes were supposed to be. This",
+    "project has been bitten by exactly that."
+  ],
+  "source": "github.com/pkachuc/vinctor-conformance@1c5d3d020cd5e49785cf45600efb443e132be66a fixtures/multi-effect.json",
+  "sha256": "7d29a8b08177b2df6acda962c2da46a33298972477b9af1f2b691036a7702a10"
+}

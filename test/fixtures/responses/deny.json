@@ -1,0 +1,1 @@
+{ "decision": "deny", "error": "action_denied", "reason": "out of scope", "grant_id": "grnt_test", "audit_event_id": "evt_y" }

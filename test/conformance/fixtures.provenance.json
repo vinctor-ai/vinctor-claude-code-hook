@@ -1,0 +1,23 @@
+{
+  "_comment": [
+    "Provenance for the VENDORED copy of the canon family fixtures.",
+    "test/conformance.test.ts recomputes the sha256 of the vendored file and",
+    "fails if it differs, so the fixtures cannot be edited in this repo",
+    "without re-vendoring from the source below. Regenerate upstream with",
+    "`npm run gen` in vinctor-conformance; never hand-edit either copy.",
+    "To change the contract: change it in vinctor-conformance, then re-vendor",
+    "here AND in the sibling hook, updating source + sha256 in both.",
+    "NOTE: `source` is embedded in fixtures.json itself, so re-pinning it",
+    "changes the file's bytes - always recompute sha256 AFTER editing source.",
+    "",
+    "`source` MUST name a commit reachable from vinctor-conformance `main`.",
+    "Verify it BEFORE writing it down:",
+    "  git -C ../vinctor-conformance fetch --prune",
+    "  git -C ../vinctor-conformance merge-base --is-ancestor <sha> origin/main",
+    "A pin to a PR branch dies when that branch is deleted on merge, and then",
+    "nobody can re-derive what the vendored bytes were supposed to be. This",
+    "project has been bitten by exactly that."
+  ],
+  "source": "github.com/pkachuc/vinctor-conformance@23f4b5465bd0e8b676d1d14aba9f9a234f99520a fixtures/{filesystem,github,shell,slack}.json",
+  "sha256": "3e8462d41c5da95bd9350e14246b0d8f57f0f082ced99ccba58f802dd988214d"
+}

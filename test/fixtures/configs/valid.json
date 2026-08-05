@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "rules": [
+    { "tool": "Bash", "matchType": "prefix", "pattern": "npm publish", "action": "deploy", "resource": "npm/package" },
+    { "tool": "Read", "matchType": "glob", "pattern": "**/.env*", "action": "read", "resource": "secret/env" }
+  ]
+}
